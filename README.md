@@ -66,18 +66,6 @@
   </tr>
 </table>
 
-<details>
-  <summary>🗂️ <b>更多公开归档项目 // More Archives</b>（点击展开）</summary>
-  <br />
-
-  | 项目 | 简介 | 主要技术 |
-  | :--- | :--- | :--- |
-  | [`django_onlinshop`](https://github.com/Shid1t/django_onlinshop) | Django 在线商城实践项目 | `Python` · `Django` |
-  | [`Python-CourseSystem`](https://github.com/Shid1t/Python-CourseSystem) | Python 面向对象选课系统练手项目 | `Python` · `OOP` |
-  | [`Ptyhon-ATM`](https://github.com/Shid1t/Ptyhon-ATM) | Python ATM 模拟练习项目 | `Python` |
-
-</details>
-
 <p align="center">
   <img src="./assets/divider-neon.svg" alt="" width="100%" />
 </p>
