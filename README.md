@@ -88,8 +88,10 @@
   <img src="./assets/github-telemetry.svg" alt="GitHub Telemetry and Language DNA" width="100%" />
 </p>
 
-<!-- 🐍 启用 .github/workflows/snake.yml 并运行一次后，取消下面注释即可展示赛博贪吃蛇贡献图！ -->
-<!--
+<p align="center">
+  <img src="./assets/divider-neon.svg" alt="" width="100%" />
+</p>
+
 ### `05` · 贡献霓虹蛇 `// CONTRIBUTION SNAKE`
 
 <p align="center">
@@ -99,7 +101,6 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Shid1t/Shid1t/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
--->
 
 <p align="center">
   <img src="./assets/footer-wave.svg" alt="Stay curious, keep shipping." width="100%" />
