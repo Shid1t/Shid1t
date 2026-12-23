@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305" role="img" aria-label="Shidt Animated Terminal Bio">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14"/>
+      <stop offset="100%" stop-color="#0d1120"/>
+    </linearGradient>
+    <linearGradient id="barBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#11192e"/>
+      <stop offset="50%" stop-color="#161430"/>
+      <stop offset="100%" stop-color="#1d1128"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff2e97" stop-opacity="0.75"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="1196" height="301" rx="16"/>
+    </clipPath>
+    <clipPath id="c1"><rect class="rev1" x="42" y="64" width="1120" height="32"/></clipPath>
+    <clipPath id="c2"><rect class="rev2" x="42" y="96" width="1120" height="32"/></clipPath>
+    <clipPath id="c3"><rect class="rev3" x="42" y="138" width="1120" height="32"/></clipPath>
+    <clipPath id="c4"><rect class="rev4" x="42" y="168" width="1120" height="32"/></clipPath>
+    <clipPath id="c5"><rect class="rev5" x="42" y="208" width="1120" height="32"/></clipPath>
+    <clipPath id="c6"><rect class="rev6" x="42" y="238" width="1120" height="32"/></clipPath>
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+      .sans { font-family: 'PingFang SC', 'Microsoft YaHei', 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .blink { animation: blink 1s steps(1, end) infinite; }
+
+      .rev1 { animation: reveal 16s linear infinite; }
+      .rev2 { animation: reveal 16s linear infinite; }
+      .rev3 { animation: reveal 16s linear infinite; }
+      .rev4 { animation: reveal 16s linear infinite; }
+      .rev5 { animation: reveal 16s linear infinite; }
+      .rev6 { animation: reveal 16s linear infinite; }
+
+      /* Progressive reveal with long readable hold (all visible 28%..94%) */
+      .line1 { animation: show1 16s ease-out infinite; }
+      .line2 { animation: show2 16s ease-out infinite; }
+      .line3 { animation: show3 16s ease-out infinite; }
+      .line4 { animation: show4 16s ease-out infinite; }
+      .line5 { animation: show5 16s ease-out infinite; }
+      .line6 { animation: show6 16s ease-out infinite; }
+
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes reveal { 0%, 100% { width: 1120px; } }
+      @keyframes show1 { 0% { opacity: 0.9; } 2%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+      @keyframes show2 { 0%, 3% { opacity: 0.35; } 8%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+      @keyframes show3 { 0%, 8% { opacity: 0.35; } 13%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+      @keyframes show4 { 0%, 13% { opacity: 0.35; } 18%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+      @keyframes show5 { 0%, 18% { opacity: 0.35; } 23%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+      @keyframes show6 { 0%, 22% { opacity: 0.35; } 27%, 94% { opacity: 1; } 98%, 100% { opacity: 0.2; } }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <!-- Terminal Body -->
+    <rect x="0" y="0" width="1200" height="305" fill="url(#termBg)"/>
+    <!-- Subtle ambient side glow -->
+    <rect x="0" y="46" width="4" height="259" fill="#00f0ff" opacity="0.5"/>
+
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="1200" height="46" fill="url(#barBg)"/>
+    <line x1="0" y1="46" x2="1200" y2="46" stroke="#243154" stroke-width="1"/>
+
+    <!-- Window Buttons -->
+    <circle cx="28" cy="23" r="6.5" fill="#ff5f57"/>
+    <circle cx="52" cy="23" r="6.5" fill="#febc2e"/>
+    <circle cx="76" cy="23" r="6.5" fill="#28c840"/>
+
+    <!-- Window Title -->
+    <text class="mono" x="600" y="28" text-anchor="middle" font-size="13.5" fill="#94a3b8" letter-spacing="0.5">
+      shidt@github: <tspan fill="#00f0ff">~/profile</tspan> — zsh (256-color neon)
+    </text>
+
+    <!-- Status Right -->
+    <circle cx="1108" cy="23" r="3.8" fill="#00f5a0" filter="url(#dotGlow)"/>
+    <text class="mono" x="1120" y="27.5" font-size="11" fill="#6ee7b7" letter-spacing="1">LIVE</text>
+
+    <!-- Terminal Content -->
+    <g class="mono" font-size="15.5">
+      <!-- Line 1: whoami -->
+      <g class="line1" clip-path="url(#c1)">
+        <text x="42" y="86">
+          <tspan fill="#00f5a0" font-weight="700">shidt@cyber</tspan>
+          <tspan fill="#64748b"> ~ </tspan>
+          <tspan fill="#ff4db8" font-weight="700">❯</tspan>
+          <tspan fill="#e2e8f0"> whoami</tspan>
+        </text>
+      </g>
+      <g class="line2" clip-path="url(#c2)">
+        <text class="sans" x="42" y="118" font-size="16" fill="#cbd5e1">
+          <tspan fill="#00f0ff" font-weight="700">Shidt (@Shid1t)</tspan>
+          <tspan fill="#64748b">  //  </tspan>
+          <tspan fill="#f8fafc">一闪而过的想法，都值得被代码留下。</tspan>
+          <tspan fill="#94a3b8" font-size="13.5">  —  Every spark of inspiration deserves to be built.</tspan>
+        </text>
+      </g>
+
+      <!-- Line 2: cat mindset.json -->
+      <g class="line3" clip-path="url(#c3)">
+        <text x="42" y="160">
+          <tspan fill="#00f5a0" font-weight="700">shidt@cyber</tspan>
+          <tspan fill="#64748b"> ~ </tspan>
+          <tspan fill="#ff4db8" font-weight="700">❯</tspan>
+          <tspan fill="#e2e8f0"> cat profile.yml</tspan>
+        </text>
+      </g>
+      <g class="line4" clip-path="url(#c4)">
+        <text x="42" y="190" font-size="14.5">
+          <tspan fill="#c084fc">role:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fde047">"Full-Stack Developer &amp; AI Builder"</tspan>
+          <tspan fill="#475569">   |   </tspan>
+          <tspan fill="#c084fc">focus:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#7dd3fc">["Web Apps", "Desktop/Tauri", "MCP &amp; Skills"]</tspan>
+        </text>
+      </g>
+
+      <!-- Line 3: mission -->
+      <g class="line5" clip-path="url(#c5)">
+        <text x="42" y="230">
+          <tspan fill="#00f5a0" font-weight="700">shidt@cyber</tspan>
+          <tspan fill="#64748b"> ~ </tspan>
+          <tspan fill="#ff4db8" font-weight="700">❯</tspan>
+          <tspan fill="#e2e8f0"> echo $PHILOSOPHY</tspan>
+        </text>
+      </g>
+      <g class="line6" clip-path="url(#c6)">
+        <text class="sans" x="42" y="262" font-size="15.5">
+          <tspan fill="#00f0ff">▸</tspan>
+          <tspan fill="#e2e8f0"> 热爱打磨好用又好看的效率工具，把复杂工程变成丝滑体验  </tspan>
+          <tspan class="mono" fill="#a855f7" font-size="14">Coffee → Code → Automate → Ship</tspan>
+        </text>
+      </g>
+
+      <!-- Blinking Cursor Line -->
+      <text x="42" y="288">
+        <tspan fill="#00f5a0" font-weight="700">shidt@cyber</tspan>
+        <tspan fill="#64748b"> ~ </tspan>
+        <tspan fill="#ff4db8" font-weight="700">❯</tspan>
+      </text>
+      <rect class="blink" x="188" y="274" width="10" height="17" rx="1.5" fill="#00f0ff" filter="url(#dotGlow)"/>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="302" rx="16" fill="none" stroke="url(#termBorder)" stroke-width="1.6"/>
+</svg>

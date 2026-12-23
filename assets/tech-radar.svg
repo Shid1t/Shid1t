@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Tech Stack HUD">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c19"/>
+      <stop offset="100%" stop-color="#111026"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#41b883"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2e97"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
+      .sans { font-family: 'PingFang SC', 'Microsoft YaHei', 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .p1 { animation: pulseBar 3.6s ease-in-out infinite; }
+      .p2 { animation: pulseBar 3.6s ease-in-out infinite 0.7s; }
+      .p3 { animation: pulseBar 3.6s ease-in-out infinite 1.4s; }
+      @keyframes pulseBar {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Card 1: Frontend -->
+  <g transform="translate(0, 0)">
+    <rect x="1.5" y="1.5" width="381" height="249" rx="16" fill="url(#cBg)" stroke="#00f0ff" stroke-opacity="0.48" stroke-width="1.5"/>
+    <rect x="24" y="22" width="4" height="22" rx="2" fill="#00f0ff" filter="url(#glow)"/>
+    <text class="mono" x="38" y="38" font-size="15" font-weight="700" fill="#00f0ff" letter-spacing="1.8">FRONTEND</text>
+    <text class="sans" x="358" y="38" text-anchor="end" font-size="12.5" fill="#64748b">前端与交互</text>
+
+    <line x1="24" y1="56" x2="358" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Pills Row 1 -->
+    <g transform="translate(24, 78)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="96" height="32" rx="8" fill="#0d2324" stroke="#41b883" stroke-opacity="0.75"/>
+      <circle cx="16" cy="16" r="4" fill="#41b883"/><text x="28" y="20.5" fill="#a7f3d0">Vue 3</text>
+
+      <rect x="108" y="0" width="124" height="32" rx="8" fill="#0d1d33" stroke="#3178c6" stroke-opacity="0.85"/>
+      <circle cx="124" cy="16" r="4" fill="#38bdf8"/><text x="136" y="20.5" fill="#bae6fd">TypeScript</text>
+
+      <rect x="244" y="0" width="90" height="32" rx="8" fill="#211f0e" stroke="#f1e05a" stroke-opacity="0.75"/>
+      <circle cx="260" cy="16" r="4" fill="#f1e05a"/><text x="272" y="20.5" fill="#fef08a">JS / ES</text>
+    </g>
+
+    <!-- Pills Row 2 -->
+    <g transform="translate(24, 122)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="84" height="32" rx="8" fill="#171230" stroke="#a855f7" stroke-opacity="0.7"/>
+      <circle cx="16" cy="16" r="4" fill="#c084fc"/><text x="28" y="20.5" fill="#e9d5ff">Vite</text>
+
+      <rect x="96" y="0" width="134" height="32" rx="8" fill="#0b202b" stroke="#06b6d4" stroke-opacity="0.75"/>
+      <circle cx="112" cy="16" r="4" fill="#22d3ee"/><text x="124" y="20.5" fill="#cffafe">TailwindCSS</text>
+
+      <rect x="242" y="0" width="92" height="32" rx="8" fill="#241c0d" stroke="#f59e0b" stroke-opacity="0.7"/>
+      <circle cx="258" cy="16" r="4" fill="#fbbf24"/><text x="270" y="20.5" fill="#fde68a">Pinia</text>
+    </g>
+
+    <!-- Power Bar -->
+    <text class="mono" x="24" y="194" font-size="11" fill="#94a3b8" letter-spacing="1">CORE PROFICIENCY</text>
+    <text class="mono" x="358" y="194" text-anchor="end" font-size="11" fill="#00f0ff" font-weight="700">PRIMARY</text>
+    <rect x="24" y="204" width="334" height="10" rx="5" fill="#11192e"/>
+    <rect class="p1" x="24" y="204" width="308" height="10" rx="5" fill="url(#barCyan)" filter="url(#glow)"/>
+    <text class="sans" x="24" y="233" font-size="11.5" fill="#64748b">响应式界面 · 深色模式 · 组件化工程 · PWA</text>
+  </g>
+
+  <!-- Card 2: Backend -->
+  <g transform="translate(408, 0)">
+    <rect x="1.5" y="1.5" width="381" height="249" rx="16" fill="url(#cBg)" stroke="#a855f7" stroke-opacity="0.52" stroke-width="1.5"/>
+    <rect x="24" y="22" width="4" height="22" rx="2" fill="#a855f7" filter="url(#glow)"/>
+    <text class="mono" x="38" y="38" font-size="15" font-weight="700" fill="#c084fc" letter-spacing="1.8">BACKEND</text>
+    <text class="sans" x="358" y="38" text-anchor="end" font-size="12.5" fill="#64748b">后端与数据</text>
+
+    <line x1="24" y1="56" x2="358" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+    <g transform="translate(24, 78)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="108" height="32" rx="8" fill="#0f1d33" stroke="#3b82f6" stroke-opacity="0.8"/>
+      <circle cx="16" cy="16" r="4" fill="#60a5fa"/><text x="28" y="20.5" fill="#bfdbfe">Python</text>
+
+      <rect x="120" y="0" width="108" height="32" rx="8" fill="#0a2420" stroke="#10b981" stroke-opacity="0.8"/>
+      <circle cx="136" cy="16" r="4" fill="#34d399"/><text x="148" y="20.5" fill="#a7f3d0">FastAPI</text>
+
+      <rect x="240" y="0" width="94" height="32" rx="8" fill="#0e221b" stroke="#22c55e" stroke-opacity="0.65"/>
+      <circle cx="256" cy="16" r="4" fill="#4ade80"/><text x="268" y="20.5" fill="#bbf7d0">Django</text>
+    </g>
+
+    <g transform="translate(24, 122)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="122" height="32" rx="8" fill="#23121d" stroke="#f43f5e" stroke-opacity="0.65"/>
+      <circle cx="16" cy="16" r="4" fill="#fb7185"/><text x="28" y="20.5" fill="#fecdd3">SQLAlchemy</text>
+
+      <rect x="134" y="0" width="114" height="32" rx="8" fill="#111a33" stroke="#6366f1" stroke-opacity="0.75"/>
+      <circle cx="150" cy="16" r="4" fill="#818cf8"/><text x="162" y="20.5" fill="#c7d2fe">Postgres</text>
+
+      <rect x="260" y="0" width="74" height="32" rx="8" fill="#121e2b" stroke="#38bdf8" stroke-opacity="0.65"/>
+      <circle cx="274" cy="16" r="4" fill="#7dd3fc"/><text x="284" y="20.5" fill="#e0f2fe">JWT</text>
+    </g>
+
+    <text class="mono" x="24" y="194" font-size="11" fill="#94a3b8" letter-spacing="1">CORE PROFICIENCY</text>
+    <text class="mono" x="358" y="194" text-anchor="end" font-size="11" fill="#c084fc" font-weight="700">SOLID</text>
+    <rect x="24" y="204" width="334" height="10" rx="5" fill="#11192e"/>
+    <rect class="p2" x="24" y="204" width="286" height="10" rx="5" fill="url(#barPurple)" filter="url(#glow)"/>
+    <text class="sans" x="24" y="233" font-size="11.5" fill="#64748b">REST API · ORM 建模 · SQLite / PG · 鉴权体系</text>
+  </g>
+
+  <!-- Card 3: Desktop & AI -->
+  <g transform="translate(816, 0)">
+    <rect x="1.5" y="1.5" width="382" height="249" rx="16" fill="url(#cBg)" stroke="#ff2e97" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="24" y="22" width="4" height="22" rx="2" fill="#ff2e97" filter="url(#glow)"/>
+    <text class="mono" x="38" y="38" font-size="15" font-weight="700" fill="#ff4db8" letter-spacing="1.8">AI &amp; DESKTOP</text>
+    <text class="sans" x="358" y="38" text-anchor="end" font-size="12.5" fill="#64748b">跨端与智能体</text>
+
+    <line x1="24" y1="56" x2="358" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+    <g transform="translate(24, 78)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="96" height="32" rx="8" fill="#111c29" stroke="#22d3ee" stroke-opacity="0.75"/>
+      <circle cx="16" cy="16" r="4" fill="#22d3ee"/><text x="28" y="20.5" fill="#cffafe">Tauri</text>
+
+      <rect x="108" y="0" width="88" height="32" rx="8" fill="#261710" stroke="#ea580c" stroke-opacity="0.75"/>
+      <circle cx="124" cy="16" r="4" fill="#fb923c"/><text x="136" y="20.5" fill="#fed7aa">Rust</text>
+
+      <rect x="208" y="0" width="126" height="32" rx="8" fill="#240f26" stroke="#ff2e97" stroke-opacity="0.8"/>
+      <circle cx="224" cy="16" r="4" fill="#ff4db8"/><text x="236" y="20.5" fill="#fbcfe8">MCP Server</text>
+    </g>
+
+    <g transform="translate(24, 122)" class="mono" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="118" height="32" rx="8" fill="#1c1130" stroke="#a855f7" stroke-opacity="0.75"/>
+      <circle cx="16" cy="16" r="4" fill="#c084fc"/><text x="28" y="20.5" fill="#e9d5ff">AI Skills</text>
+
+      <rect x="130" y="0" width="108" height="32" rx="8" fill="#0d1e2b" stroke="#00f0ff" stroke-opacity="0.7"/>
+      <circle cx="146" cy="16" r="4" fill="#00f0ff"/><text x="158" y="20.5" fill="#bae6fd">Sidecar</text>
+
+      <rect x="250" y="0" width="84" height="32" rx="8" fill="#141a29" stroke="#94a3b8" stroke-opacity="0.65"/>
+      <circle cx="266" cy="16" r="4" fill="#cbd5e1"/><text x="278" y="20.5" fill="#f1f5f9">Git</text>
+    </g>
+
+    <text class="mono" x="24" y="194" font-size="11" fill="#94a3b8" letter-spacing="1">EXPLORATION INDEX</text>
+    <text class="mono" x="358" y="194" text-anchor="end" font-size="11" fill="#ff4db8" font-weight="700">ACTIVE</text>
+    <rect x="24" y="204" width="334" height="10" rx="5" fill="#11192e"/>
+    <rect class="p3" x="24" y="204" width="268" height="10" rx="5" fill="url(#barPink)" filter="url(#glow)"/>
+    <text class="sans" x="24" y="233" font-size="11.5" fill="#64748b">桌面端封装 · Agent 插件生态 · 工作流自动化</text>
+  </g>
+</svg>

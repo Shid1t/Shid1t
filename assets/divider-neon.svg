@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Neon Divider">
+  <defs>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00f0ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#ff2e97" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff2e97" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ff2e97" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .beam { animation: sweep 4.2s ease-in-out infinite; }
+      .dia { animation: spinGlow 3s ease-in-out infinite; transform-origin: 600px 14px; }
+      @keyframes sweep {
+        0% { transform: translateX(-260px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+      @keyframes spinGlow {
+        0%, 100% { opacity: 0.85; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.22); }
+      }
+    ]]></style>
+  </defs>
+  <line x1="24" y1="14" x2="1176" y2="14" stroke="url(#rail)" stroke-width="1.5"/>
+  <rect class="beam" x="0" y="12.5" width="220" height="3" rx="1.5" fill="url(#pulse)" filter="url(#g)"/>
+  <g class="dia" filter="url(#g)">
+    <polygon points="600,6 608,14 600,22 592,14" fill="#0d1117" stroke="#00f0ff" stroke-width="1.8"/>
+    <polygon points="600,10 604,14 600,18 596,14" fill="#ff2e97"/>
+  </g>
+</svg>
